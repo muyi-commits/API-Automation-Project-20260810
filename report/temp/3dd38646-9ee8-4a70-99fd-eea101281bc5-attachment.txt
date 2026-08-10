@@ -1,0 +1,7 @@
+{
+    "error": "",
+    "error_code": "",
+    "queryTime": "2026-08-09 15:08:14",
+    "status": "0",
+    "translate_language": "zh-CN"
+}
